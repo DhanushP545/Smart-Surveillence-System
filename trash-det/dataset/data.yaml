@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 10
+names: ['battery', 'can', 'cardboard', 'drink carton', 'glass bottle', 'paper', 'plastic bag', 'plastic bottle', 'plastic bottle cap', 'pop tab']
+
+roboflow:
+  workspace: fyp-bfx3h
+  project: yolov8-trash-detections
+  version: 6
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/fyp-bfx3h/yolov8-trash-detections/dataset/6
